@@ -1,0 +1,6 @@
+{
+  "name": "كُثبان",
+  "description": "لعبة أركيد عربية للجوال — تزلّج وحلّق فوق كثبان الصحراء، اجمع الفوانيس الذهبية، وتجاوز العقبات بلمسة واحدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

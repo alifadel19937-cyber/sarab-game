@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#281A2B"/>
+      <stop offset="48%" stop-color="#8B4646"/>
+      <stop offset="78%" stop-color="#E58B58"/>
+      <stop offset="100%" stop-color="#F7C77D"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#FFF4C8" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FFD079" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFD079" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duneBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C96D46"/>
+      <stop offset="100%" stop-color="#6F3230"/>
+    </linearGradient>
+    <linearGradient id="duneMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E38A53"/>
+      <stop offset="100%" stop-color="#532326"/>
+    </linearGradient>
+    <linearGradient id="duneFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C1E23"/>
+      <stop offset="100%" stop-color="#1D1119"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="212" r="145" fill="url(#sunGlow)"/>
+  <!-- subtle stars -->
+  <circle cx="118" cy="108" r="3" fill="#FFF7DE" opacity="0.8"/>
+  <circle cx="182" cy="76" r="2.2" fill="#FFF7DE" opacity="0.65"/>
+  <circle cx="352" cy="94" r="2.8" fill="#FFF7DE" opacity="0.75"/>
+  <circle cx="404" cy="148" r="2" fill="#FFF7DE" opacity="0.6"/>
+  <circle cx="148" cy="166" r="1.8" fill="#FFF7DE" opacity="0.55"/>
+  <!-- sun -->
+  <circle cx="256" cy="212" r="68" fill="#FFF2C2"/>
+  <circle cx="280" cy="198" r="56" fill="#E8915C" opacity="0.18"/>
+  <!-- back dune -->
+  <path d="M0 326 Q 128 260, 268 312 T 512 288 L 512 512 L 0 512 Z" fill="url(#duneBack)"/>
+  <!-- mid dune -->
+  <path d="M0 368 Q 160 288, 324 358 T 512 340 L 512 512 L 0 512 Z" fill="url(#duneMid)"/>
+  <!-- golden scarf ribbon & lantern -->
+  <path d="M138 300 Q 192 270, 240 286 T 318 268" fill="none" stroke="#FFE699" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="322" cy="264" r="16" fill="#FFF3B8"/>
+  <circle cx="322" cy="264" r="28" fill="#FFE28A" opacity="0.32"/>
+  <!-- front dune -->
+  <path d="M0 404 Q 140 444, 290 388 T 512 406 L 512 512 L 0 512 Z" fill="url(#duneFront)"/>
+</svg>
